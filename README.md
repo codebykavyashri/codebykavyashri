@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hey there! 👋 I'm Kavyashri
 
-<!--
-**codebykavyashri/codebykavyashri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | Python Programmer
 
-Here are some ideas to get you started:
+🎓 BSc Computer Science Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about coding, problem-solving and building
+creative software solutions.
+
+🌱 Currently learning Python and SQL.
+
+### 🛠️ Technical Skills
+
+- Python
+- SQL
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+### 🚀 What I'm Working On
+
+- Student Management System
+- Python Projects
+- Fairy Quest Game
+- Personal Portfolio Website
+
+### 🎯 My Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies.
+- Grow as a Software Developer.
+
+### 📫 Connect With Me
+
+📧 Email: kavyashri276@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
