@@ -1,66 +1,115 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=220&section=header&text=Kavyashri&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%7C%20AI%20%7C%20Data%20Analytics&descAlignY=58&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:FF61D2,25:B967FF,50:5B8CFF,75:00D4FF,100:00F5A0&text=KAVYASHRI&fontSize=65&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=PYTHON%20%7C%20AI%20%7C%20DATA%20ANALYTICS&descSize=18&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F093FB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Python+Developer;AI+%26+Automation+Enthusiast;Future+Data+Analyst"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=2500&pause=700&color=FF61D2&center=true&vCenter=true&width=650&lines=Hey+There!+Welcome+to+My+Profile+%F0%9F%92%96;Aspiring+Python+Developer+%F0%9F%90%8D;AI+Automation+Enthusiast+%F0%9F%A4%96;Future+Data+Analyst+%F0%9F%93%8A;Dream+Big.+Build+Bigger.+%E2%9C%A8"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Codebykavyashri&label=PROFILE+VIEWS&color=ff69b4&style=for-the-badge"/>
 
 </div>
 
-## 💜 About Me
+---
 
-🎓 Computer Science Graduate  
-🐍 Python Developer in Progress  
-🤖 Exploring Artificial Intelligence  
-📊 Learning Data Analytics  
-💼 Open to Job Opportunities
+<img src="https://img.shields.io/badge/ABOUT%20ME-FF61D2?style=for-the-badge"/>
 
-## 🛠️ Tech Stack
+### 💗 Hello! I'm Kavyashri
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=dark"/>
-</p>
+🎓 B.Sc. Computer Science Graduate
 
-## 🌈 My Skills
+📚 Currently Pursuing M.Sc. Computer Science
 
-<p align="center">
+🐍 Learning Python Development
 
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
-<img src="https://img.shields.io/badge/AI-9B59B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Analytics-00BCD4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Automation-FF69B4?style=for-the-badge"/>
+🤖 Exploring Artificial Intelligence & Automation
 
-</p>
+📊 Interested in Data Analytics
 
-## 🏆 Internship Experience
+💼 Open to Entry-Level Opportunities
 
-- Tata Micro-Internship
-- AI Use in Workplace
-- Data Analytics in AI
+---
 
-## 🚀 Featured Projects
+<img src="https://img.shields.io/badge/MY%20TECH%20UNIVERSE-9B59B6?style=for-the-badge"/>
 
-| Project | Technology |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/PYTHON-FFD43B?style=for-the-badge&logo=python&logoColor=306998"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-9B59B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-00BCD4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AUTOMATION-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GITHUB-222222?style=for-the-badge&logo=github"/>
+
+</div>
+
+---
+
+<img src="https://img.shields.io/badge/INTERNSHIP%20JOURNEY-00BCD4?style=for-the-badge"/>
+
+### 🏆 My Experience
+
+| Experience | Area |
 |---|---|
-| Python Automation | Python |
-| AI Resume Analyzer | Python, AI |
-| Data Analytics Dashboard | Python, Data Analytics |
+| Tata Micro-Internship | Internship |
+| AI Use in Workplace | Artificial Intelligence |
+| Data Analytics in AI | Data Analytics |
 
-## 📊 GitHub Statistics
+---
+
+<img src="https://img.shields.io/badge/MY%20PROJECTS-FF69B4?style=for-the-badge"/>
+
+### 🚀 Things I'm Building
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Codebykavyashri&show_icons=true&theme=radical&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codebykavyashri&layout=compact&theme=radical&hide_border=true"/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Codebykavyashri&theme=radical&hide_border=true"/>
+| 💎 Project | 🛠️ Technology | Status |
+|---|---|---|
+| Python Automation Tool | Python | Planning |
+| AI Resume Analyzer | Python + AI | Planning |
+| Data Analytics Dashboard | Python | Planning |
 
 </div>
 
+---
+
+<img src="https://img.shields.io/badge/GITHUB%20STATISTICS-8A2BE2?style=for-the-badge"/>
+
 <div align="center">
 
-### 💖 Dream | Learn | Build | Repeat
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Codebykavyashri&show_icons=true&theme=radical&hide_border=true&border_radius=15&title_color=FF61D2&icon_color=00D4FF"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f093fb,50:764ba2,100:667eea&height=120&section=footer"/>
+<br><br>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codebykavyashri&layout=compact&theme=radical&hide_border=true"/>
+
+<br><br>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Codebykavyashri&theme=radical&hide_border=true"/>
+
+</div>
+
+---
+
+<img src="https://img.shields.io/badge/MY%20MINDSET-FFD700?style=for-the-badge"/>
+
+<div align="center">
+
+### ✨ DREAM BIG. LEARN DAILY. BUILD FEARLESSLY.
+
+💗 Code with Passion
+
+💜 Learn with Curiosity
+
+💙 Grow with Confidence
+
+🌈 Create Your Own Future
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,25:00D4FF,50:5B8CFF,75:B967FF,100:FF61D2&height=150&section=footer"/>
 
 </div>
